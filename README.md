@@ -183,4 +183,4 @@ Defensive architecture and software supply chain controls aligned with PIPEDA, B
 
 ***
 
-© 2026 TAVARDT. All rights reserved.
+© 2027 TAVARDT. All rights reserved.
